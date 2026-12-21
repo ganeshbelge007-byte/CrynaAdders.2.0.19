@@ -1,0 +1,20 @@
+settings:
+  menu-title: "<gradient:#38bdf8:#a78bfa><bold>CrynaAdders</bold></gradient>"
+  menu-size: 27
+  give-message: "<green>Custom item delivered: <white>{item}</white>"
+
+items:
+  ruby:
+    material: AMETHYST_SHARD
+    name: "<gradient:#ff4d6d:#ff9f1c><bold>Ruby Crystal</bold></gradient>"
+    lore:
+      - "<gray>A custom item from CrynaAdders."
+      - "<dark_gray>Item ID: ruby"
+    amount: 1
+  sky_gem:
+    material: DIAMOND
+    name: "<gradient:#38bdf8:#ffffff><bold>Sky Gem</bold></gradient>"
+    lore:
+      - "<gray>A rare custom gem."
+      - "<dark_gray>Item ID: sky_gem"
+    amount: 1

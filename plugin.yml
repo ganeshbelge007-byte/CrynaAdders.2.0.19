@@ -1,0 +1,15 @@
+name: CrynaAdders
+version: 1.0.0
+main: com.cryna.crynaadders.CrynaAdders
+api-version: '26.3'
+author: Cryna
+description: Original custom content foundation for Paper 26.3
+commands:
+  ca:
+    description: CrynaAdders main command
+    usage: /ca
+    aliases: [crynaadders]
+permissions:
+  crynaadders.admin:
+    description: Allows all CrynaAdders admin commands
+    default: op
